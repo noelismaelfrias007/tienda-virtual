@@ -156,6 +156,7 @@ input.invalido,
   padding: 12px;
   text-align: center;
   background-color: #fafbfc;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
 }
 
 .producto h3 {
@@ -179,4 +180,11 @@ input.invalido,
 .sin-resultados {
   color: #777;
   font-style: italic;
+}
+
+/* Efecto visual al pasar el cursor */
+.producto:hover {
+  border-color: #f28c28;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-3px);
 }
