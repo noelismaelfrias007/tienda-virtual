@@ -91,7 +91,9 @@ var PRODUCTOS = [
   { nombre: "Juego de sábanas", categoria: "Hogar", precio: 1600 },
   { nombre: "Lámpara de escritorio", categoria: "Hogar", precio: 990 },
   { nombre: "Balón de baloncesto", categoria: "Deportes", precio: 1100 },
-  { nombre: "Mancuernas 10 lb (par)", categoria: "Deportes", precio: 1750 }
+  { nombre: "Mancuernas 10 lb (par)", categoria: "Deportes", precio: 1750 },
+  { nombre: "Teclado mecánico", categoria: "Tecnología", precio: 2800 },
+  { nombre: "Monitor gamer", categoria: "Tecnología", precio: 12500 }
 ];
 
 // 5. Filtra la lista de productos según el texto buscado
