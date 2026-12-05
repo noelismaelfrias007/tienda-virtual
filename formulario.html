@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MiTienda | Registro</title>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <header>
@@ -20,15 +21,18 @@
   <main>
     <section>
       <h2>Formulario de registro</h2>
-      <form id="form-registro" action="#" method="post">
+      <form id="form-registro" action="#" method="post" novalidate>
         <label for="nombre">Nombre completo</label>
         <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez">
+        <span class="error" id="error-nombre"></span>
 
         <label for="correo">Correo electrónico</label>
         <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com">
+        <span class="error" id="error-correo"></span>
 
         <label for="telefono">Teléfono</label>
         <input type="tel" id="telefono" name="telefono" placeholder="809-000-0000">
+        <span class="error" id="error-telefono"></span>
 
         <label for="categoria">Categoría de interés</label>
         <select id="categoria" name="categoria">
@@ -43,6 +47,7 @@
 
         <button type="submit" class="boton">Enviar</button>
       </form>
+      <p id="mensaje-formulario"></p>
     </section>
   </main>
 
